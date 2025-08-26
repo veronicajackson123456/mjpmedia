@@ -45,8 +45,8 @@ const Navbar = () => {
             <span className="text-amber-400">CNBC</span>
           </Link>
           <div className="text-xs text-gray-400 -mt-1">
-            <span>CNBC Finance Office Ltd • </span>
-            <span>Co no 16502087</span>
+            <span>MJP Finance Office Ltd • </span>
+            <span>Co no 165662618</span>
           </div>
         </div>
         

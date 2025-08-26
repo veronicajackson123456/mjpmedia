@@ -79,7 +79,7 @@ const Footer: React.FC = () => {
             <ul className="space-y-3">
               <li className="flex items-start">
                 <MapPin size={18} className="mr-3 mt-1 text-yellow-500" />
-                <span>CNBC Finance Office Ltd 6 St Katherines Street Northampton Co no 16502087</span>
+                <span>MJP Finance Office LTD. 6 St Katherines Street Northampton Co no 16502087</span>
               </li>
               <li className="flex items-center">
                 <Phone size={18} className="mr-3 text-yellow-500" />

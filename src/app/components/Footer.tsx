@@ -32,7 +32,7 @@ const Footer: React.FC = () => {
           {/* Column 1: Company Info */}
           <div className="space-y-4">
             <div className="flex items-center">
-              <span className="text-yellow-500 font-bold text-xl">CNBC</span>
+              <span className="text-yellow-500 font-bold text-xl">MJ PROMOTIONS</span>
               <span className="text-white font-bold">Finance Office Ltd</span>
             </div>
             

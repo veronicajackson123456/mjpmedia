@@ -211,7 +211,7 @@ const SponsorshipOpportunities: React.FC = () => {
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            with CNBC
+            with MJ PROMOTIONS
           </motion.h2>
           
           <motion.p 
@@ -499,7 +499,7 @@ const SponsorshipOpportunities: React.FC = () => {
           <Card className="bg-gradient-to-br from-gray-800/90 to-gray-900/90 border-0 shadow-xl hover:shadow-2xl hover:shadow-yellow-900/20 transition-all duration-300 overflow-hidden">
             <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-yellow-400 to-amber-500"></div>
             <CardHeader>
-              <CardTitle className="text-2xl md:text-3xl font-semibold text-center text-yellow-400">Why Sponsor with CNBC?</CardTitle>
+              <CardTitle className="text-2xl md:text-3xl font-semibold text-center text-yellow-400">Why Sponsor with MJ PROMOTIONS?</CardTitle>
               <CardDescription className="text-gray-400 text-center text-lg">
                 The leading sports advertising partnership in the industry
               </CardDescription>
@@ -561,7 +561,7 @@ const SponsorshipOpportunities: React.FC = () => {
             <div className="relative z-10">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-semibold mb-4 text-yellow-400">Ready to Make an Impact?</h2>
               <p className="text-gray-300 mb-8 max-w-2xl mx-auto text-lg">
-                Take your brand to the next level with CNBC's sports sponsorship opportunities. 
+                Take your brand to the next level with MJ PROMOTIONS sports sponsorship opportunities. 
                 Let's create a campaign that resonates with millions.
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">

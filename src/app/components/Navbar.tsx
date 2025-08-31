@@ -42,7 +42,7 @@ const Navbar = () => {
             href="/"
             className="text-2xl font-bold tracking-wide relative group"
           >
-            <span className="text-amber-400">CNBC</span>
+            <span className="text-amber-400">MJ PROMOTIONS</span>
           </Link>
           <div className="text-xs text-gray-400 -mt-1">
             <span>MJP Finance Office Ltd • </span>

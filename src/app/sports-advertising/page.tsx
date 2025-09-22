@@ -229,36 +229,8 @@ export default function SportsAdvertisingPage() {
             </motion.div>
           </motion.div>
 
-          {/* Stats Section */}
-          <motion.div 
-            ref={statsRef}
-            className="grid grid-cols-2 md:grid-cols-4 gap-6 my-20"
-          >
-            {[
-              { value: '150M+', label: 'Fans Reached' },
-              { value: '200%', label: 'Average ROI' },
-              { value: '15+', label: 'Sports Leagues' },
-              { value: '24/7', label: 'Brand Visibility' }
-            ].map((stat, idx) => (
-              <motion.div
-                key={idx}
-                className="bg-black/40 backdrop-blur-sm border border-gray-800 p-4 md:p-6 rounded-xl text-center hover:border-amber-500/50 transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                animate={statsInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: 0.2 * idx }}
-              >
-                <motion.div 
-                  className="text-2xl md:text-4xl font-bold text-amber-400 mb-1"
-                  initial={{ opacity: 0 }}
-                  animate={statsInView ? { opacity: 1 } : {}}
-                  transition={{ duration: 0.8, delay: 0.5 + 0.1 * idx }}
-                >
-                  {stat.value}
-                </motion.div>
-                <p className="text-sm md:text-base text-gray-400">{stat.label}</p>
-              </motion.div>
-            ))}
-          </motion.div>
+         
+           
 
           {/* Main Content */}
           <div className="grid gap-12 md:grid-cols-2 items-start">

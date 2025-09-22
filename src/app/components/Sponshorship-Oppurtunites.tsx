@@ -230,25 +230,11 @@ const SponsorshipOpportunities: React.FC = () => {
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.8 }}
           >
-            <motion.div 
-              className="bg-white/10 backdrop-blur-md p-4 rounded-lg flex flex-col items-center w-full md:w-auto"
-              whileHover={{ scale: 1.05, backgroundColor: 'rgba(255, 255, 255, 0.15)' }}
-              transition={{ duration: 0.3 }}
-            >
-              <span className="text-4xl font-bold text-yellow-400">{count}M+</span>
-              <span className="text-gray-200">Fans Reached</span>
-            </motion.div>
+           
             
             
             
-            <motion.div 
-              className="bg-white/10 backdrop-blur-md p-4 rounded-lg flex flex-col items-center w-full md:w-auto"
-              whileHover={{ scale: 1.05, backgroundColor: 'rgba(255, 255, 255, 0.15)' }}
-              transition={{ duration: 0.3 }}
-            >
-              <span className="text-4xl font-bold text-yellow-400">100K+</span>
-              <span className="text-gray-200">Starting Investment</span>
-            </motion.div>
+            
           </motion.div>
           
           <motion.div 
@@ -524,28 +510,7 @@ const SponsorshipOpportunities: React.FC = () => {
           </Card>
         </motion.section>
 
-        {/* Stats Section */}
-        <motion.section
-          className="mb-20 grid grid-cols-1 md:grid-cols-3 gap-8"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          custom={7}
-          variants={fadeIn}
-        >
-          <div className="bg-gray-800/50 rounded-xl p-6 text-center hover:bg-gray-800/80 transition-colors duration-300">
-            <h3 className="text-4xl md:text-5xl font-bold text-yellow-400 mb-2">120M+</h3>
-            <p className="text-gray-300">Viewers Reached Annually</p>
-          </div>
-          <div className="bg-gray-800/50 rounded-xl p-6 text-center hover:bg-gray-800/80 transition-colors duration-300">
-            <h3 className="text-4xl md:text-5xl font-bold text-yellow-400 mb-2">250+</h3>
-            <p className="text-gray-300">Major Event Partnerships</p>
-          </div>
-          <div className="bg-gray-800/50 rounded-xl p-6 text-center hover:bg-gray-800/80 transition-colors duration-300">
-            <h3 className="text-4xl md:text-5xl font-bold text-yellow-400 mb-2">95%</h3>
-            <p className="text-gray-300">Client Satisfaction Rate</p>
-          </div>
-        </motion.section>
+      
 
         {/* Call to Action Section */}
         <motion.section
